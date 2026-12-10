@@ -6,30 +6,30 @@
         "engine": "152e4558a9bf3a6b80266367e4db6d8380185c2eb29feeee10431aebbd207256",
         "inputs": [
           {
-            "sha256": "5650e31a0cf9daadc6bf5e608da14a92f37a7f967750821c6224ae135ae2a28e",
+            "sha256": "672fde7e79dddfc0995597a29ba2043286ea2aae2b41d820d2dbb87907528ffa",
             "source": "https://raw.githubusercontent.com/deezertidal/private/refs/heads/main/rule/ADLite.list"
           }
         ],
         "omitted": {},
         "outputs": {
-          "lq/generated/adlite.list": "b7b08bf1c60b6aca9b9f172917856cc6863e6a4a6b959a60228452497e17e0a7"
+          "lq/generated/adlite.list": "f8298558a9897ab9e4c2751621f9cca6a5344a87461c005af443938fd6ce648a"
         },
-        "rules": 57233
+        "rules": 57609
       },
       "mihomo": {
         "config_sha256": "a79a8ed7c506f260765fe93b7eedea1482f54a4a9e5e3ceeef104dbea59b4c52",
         "engine": "152e4558a9bf3a6b80266367e4db6d8380185c2eb29feeee10431aebbd207256",
         "inputs": [
           {
-            "sha256": "5650e31a0cf9daadc6bf5e608da14a92f37a7f967750821c6224ae135ae2a28e",
+            "sha256": "672fde7e79dddfc0995597a29ba2043286ea2aae2b41d820d2dbb87907528ffa",
             "source": "https://raw.githubusercontent.com/deezertidal/private/refs/heads/main/rule/ADLite.list"
           }
         ],
         "omitted": {},
         "outputs": {
-          "cat/adlite.yaml": "2a058c995ca190629b6f596da5702492dfbed08c3f5a87959fa4ded8d72c1fc3"
+          "cat/adlite.yaml": "1b8b3d7fb1f257ea412baea61875aa408424647b801d37252ed8011459a65791"
         },
-        "rules": 57233
+        "rules": 57609
       },
       "singbox": {
         "config_sha256": "a79a8ed7c506f260765fe93b7eedea1482f54a4a9e5e3ceeef104dbea59b4c52",
@@ -316,7 +316,7 @@
         "engine": "152e4558a9bf3a6b80266367e4db6d8380185c2eb29feeee10431aebbd207256",
         "inputs": [
           {
-            "sha256": "92234d0fd12da71a602d1299f258e9c51f2e5c5535998dfa766356ff2d7904f1",
+            "sha256": "31acf55eec74c4bb007fe990c47470f327453e8e82c6cafa3606e3ec0fe63787",
             "source": "https://github.com/DustinWin/ruleset_geodata/releases/download/mihomo-ruleset/fakeip-filter.list"
           },
           {
@@ -326,9 +326,9 @@
         ],
         "omitted": {},
         "outputs": {
-          "cat/fakeip-filter.yaml": "bd2b9ff7934bbb2dacee27aa88c2190e177aeca50912ceef40a4eae39987a5ff"
+          "cat/fakeip-filter.yaml": "67bd6c44fbb5c3d77b2c6228b2d402a7b0bf40c895a52a0154fb295a99c110a9"
         },
-        "rules": 569
+        "rules": 566
       }
     },
     "proxy": {
