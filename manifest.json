@@ -6,30 +6,30 @@
         "engine": "152e4558a9bf3a6b80266367e4db6d8380185c2eb29feeee10431aebbd207256",
         "inputs": [
           {
-            "sha256": "a2adf9371338e1eee5a8f8774fb16b5ac3b0508b7ed68415818253531852b8d0",
+            "sha256": "7fdea5b8eb9ca6fad0a18fc32d02b027c1f08b319c4d9f4ca57fa1653700758f",
             "source": "https://raw.githubusercontent.com/deezertidal/private/refs/heads/main/rule/ADLite.list"
           }
         ],
         "omitted": {},
         "outputs": {
-          "lq/generated/adlite.list": "fc4f2705c2df0d76d22ba9d82d9fd4eaf56c30ddb37e7943f5f18ecc11033599"
+          "lq/generated/adlite.list": "1997c931cb300c1609fd9f9d6d197d784eb826081d6518afb5e077b0f2f09884"
         },
-        "rules": 58568
+        "rules": 58933
       },
       "mihomo": {
         "config_sha256": "a79a8ed7c506f260765fe93b7eedea1482f54a4a9e5e3ceeef104dbea59b4c52",
         "engine": "152e4558a9bf3a6b80266367e4db6d8380185c2eb29feeee10431aebbd207256",
         "inputs": [
           {
-            "sha256": "a2adf9371338e1eee5a8f8774fb16b5ac3b0508b7ed68415818253531852b8d0",
+            "sha256": "7fdea5b8eb9ca6fad0a18fc32d02b027c1f08b319c4d9f4ca57fa1653700758f",
             "source": "https://raw.githubusercontent.com/deezertidal/private/refs/heads/main/rule/ADLite.list"
           }
         ],
         "omitted": {},
         "outputs": {
-          "cat/adlite.yaml": "9a463115b36dd7d4d58389470d499936e272403e60cd3495e40b6bbf600330f6"
+          "cat/adlite.yaml": "8ef12f44127ddf051bb4f4a721e6fcf22201636a5456e621b966695bbac89df3"
         },
-        "rules": 58568
+        "rules": 58933
       },
       "singbox": {
         "config_sha256": "a79a8ed7c506f260765fe93b7eedea1482f54a4a9e5e3ceeef104dbea59b4c52",
