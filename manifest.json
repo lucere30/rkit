@@ -6,30 +6,30 @@
         "engine": "152e4558a9bf3a6b80266367e4db6d8380185c2eb29feeee10431aebbd207256",
         "inputs": [
           {
-            "sha256": "798884ac91b3935340803523c47437d7720e8d25f4240234b2007f5c640bfdb7",
+            "sha256": "733d997528325f5685fcf1ad781262216820759c145d55cfdb6fe0d44174c1c5",
             "source": "https://raw.githubusercontent.com/deezertidal/private/refs/heads/main/rule/ADLite.list"
           }
         ],
         "omitted": {},
         "outputs": {
-          "lq/generated/adlite.list": "1c31b6107532679f93d5fc35cf34b0152074bc785ae6f2b0b0b22674ae4492c8"
+          "lq/generated/adlite.list": "c27c8cab24f22eaa84144fd3a2fde4014b707acbf03ba1750c53332e44b19ba3"
         },
-        "rules": 59649
+        "rules": 60002
       },
       "mihomo": {
         "config_sha256": "a79a8ed7c506f260765fe93b7eedea1482f54a4a9e5e3ceeef104dbea59b4c52",
         "engine": "152e4558a9bf3a6b80266367e4db6d8380185c2eb29feeee10431aebbd207256",
         "inputs": [
           {
-            "sha256": "798884ac91b3935340803523c47437d7720e8d25f4240234b2007f5c640bfdb7",
+            "sha256": "733d997528325f5685fcf1ad781262216820759c145d55cfdb6fe0d44174c1c5",
             "source": "https://raw.githubusercontent.com/deezertidal/private/refs/heads/main/rule/ADLite.list"
           }
         ],
         "omitted": {},
         "outputs": {
-          "cat/adlite.yaml": "c48818bdc0621c0c868f15c1965ea87d8e41c71dfdc03c43f4d725a4cd9e0ffd"
+          "cat/adlite.yaml": "2d1dea4629c0275cbd73a8f5f618137c336c858fec005605f1ead5f2342ef2e7"
         },
-        "rules": 59649
+        "rules": 60002
       },
       "singbox": {
         "config_sha256": "a79a8ed7c506f260765fe93b7eedea1482f54a4a9e5e3ceeef104dbea59b4c52",
@@ -264,7 +264,7 @@
         "engine": "152e4558a9bf3a6b80266367e4db6d8380185c2eb29feeee10431aebbd207256",
         "inputs": [
           {
-            "sha256": "71189609d9ab0dfe7b72920719775c11f2336c0c41a8118e2b8edaf8eb5ed36c",
+            "sha256": "0738e5c24ca37e4095a23fea841aaae19fe644827eaa72a9f4b1e73e8c4a5dff",
             "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/formula1.yaml"
           },
           {
@@ -280,7 +280,7 @@
         ],
         "omitted": {},
         "outputs": {
-          "lq/generated/f1tv.list": "3385d5c5b09c881d6580f785572d1c3e7f24f2659abe88dbc4bfd361e723b86f"
+          "lq/generated/f1tv.list": "aaf92e6bd8c3c1e54ef350f112a6ee1d67268745cdcf4a5175c1b11389d7a482"
         },
         "rules": 5
       },
@@ -289,7 +289,7 @@
         "engine": "152e4558a9bf3a6b80266367e4db6d8380185c2eb29feeee10431aebbd207256",
         "inputs": [
           {
-            "sha256": "71189609d9ab0dfe7b72920719775c11f2336c0c41a8118e2b8edaf8eb5ed36c",
+            "sha256": "0738e5c24ca37e4095a23fea841aaae19fe644827eaa72a9f4b1e73e8c4a5dff",
             "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/formula1.yaml"
           },
           {
@@ -305,7 +305,7 @@
         ],
         "omitted": {},
         "outputs": {
-          "cat/f1tv.yaml": "e11a34202ccdf9316ca7216624abc72dfe7886bd10ff5b041737c6c62c7a67d0"
+          "cat/f1tv.yaml": "14cea30959597bf27b08f4841a0616dfb99334138a3971a9ab02a2e339f1ccd7"
         },
         "rules": 5
       }
