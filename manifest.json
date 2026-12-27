@@ -6,30 +6,30 @@
         "engine": "152e4558a9bf3a6b80266367e4db6d8380185c2eb29feeee10431aebbd207256",
         "inputs": [
           {
-            "sha256": "a07bc722a7000d2ced2ded8e116fd0910c4a3a70974fe9f1cf259e020c75debc",
+            "sha256": "1324988a7e1a90af68bcbb924c7992995a9e60cc47671a3a65ad4b20c5cdce78",
             "source": "https://raw.githubusercontent.com/deezertidal/private/refs/heads/main/rule/ADLite.list"
           }
         ],
         "omitted": {},
         "outputs": {
-          "lq/generated/adlite.list": "2b488df2e7c67c8eeafcecc2e44d41b1e7ecc0883de79ff3fa538eefaa5fd9ff"
+          "lq/generated/adlite.list": "96b4065ba911ca8236c605ec0a1c0d7d95958d78d20bd9c233982dff4604b405"
         },
-        "rules": 60356
+        "rules": 60738
       },
       "mihomo": {
         "config_sha256": "a79a8ed7c506f260765fe93b7eedea1482f54a4a9e5e3ceeef104dbea59b4c52",
         "engine": "152e4558a9bf3a6b80266367e4db6d8380185c2eb29feeee10431aebbd207256",
         "inputs": [
           {
-            "sha256": "a07bc722a7000d2ced2ded8e116fd0910c4a3a70974fe9f1cf259e020c75debc",
+            "sha256": "1324988a7e1a90af68bcbb924c7992995a9e60cc47671a3a65ad4b20c5cdce78",
             "source": "https://raw.githubusercontent.com/deezertidal/private/refs/heads/main/rule/ADLite.list"
           }
         ],
         "omitted": {},
         "outputs": {
-          "cat/adlite.yaml": "134584a1b64509a9ae77ba634321f343194b34476e6278160c3de7ca81569ae4"
+          "cat/adlite.yaml": "e81b5dad22e03c1210beb932a13219c65878399ead1ac8400df430abb1674790"
         },
-        "rules": 60356
+        "rules": 60738
       },
       "singbox": {
         "config_sha256": "a79a8ed7c506f260765fe93b7eedea1482f54a4a9e5e3ceeef104dbea59b4c52",
@@ -396,7 +396,7 @@
             "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Proxy/Proxy_Domain.list"
           },
           {
-            "sha256": "4fbca4f982da6ba8722be97b4c687682d2fb05a5abf65ef5d70fa21046ba576b",
+            "sha256": "55251bd22881d0def2c7793beee5ae914ef615350321db77a87497804885b697",
             "source": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/gfw.txt"
           },
           {
@@ -410,9 +410,9 @@
         ],
         "omitted": {},
         "outputs": {
-          "lq/generated/proxy-merged.list": "9661e4067e0de771f9d3707aba775827ee0cc37b8705fab65c707443d290455f"
+          "lq/generated/proxy-merged.list": "94165bf18be8b5e50ce082de9456ab5f8c65ebe0d63d0a230e5b4d7085c34365"
         },
-        "rules": 9016
+        "rules": 9055
       },
       "mihomo": {
         "config_sha256": "80e3765ab1c34dc6a04082ffdcd0f57d5318f2504fb954361d68ff0aa4d494af",
@@ -427,7 +427,7 @@
             "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Proxy/Proxy.list"
           },
           {
-            "sha256": "6f7473e8c03f5a71ca4aee945fb03ee34b86665a6936b19212e0643b7e761878",
+            "sha256": "888f63ea53b6fc36ee8157bfe6013179c0bab1dd05c8b86fa98d2c4d9326ff0d",
             "source": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/gfw.txt"
           },
           {
@@ -438,11 +438,11 @@
         "omitted": {},
         "outputs": {
           "cat/proxy-merged-classical.yaml": "d7cb937422b350f533a78f482ed290d1f34c3850b9b69ea0ec0c998cd651a2b7",
-          "cat/proxy-merged-domain.yaml": "29e84e3d37132b156975e06c1fd69c695b98cf86e56a3629603c85cdbb563917",
+          "cat/proxy-merged-domain.yaml": "c161bdf13a2989c753a535ac2a689fa9e06cfdb71ab492a96b47084fdd1c34d8",
           "cat/proxy-merged-ip.yaml": "d35d1904b91fa0763184941627380c9dedcbcdf1172a6f274d7a23a8b7fcb062",
-          "cat/proxy-merged.yaml": "e307e0af863d85ea2adc2cffa1cd0878091a928ced00afefa3fa382bdf9834b8"
+          "cat/proxy-merged.yaml": "28d1fafdee236568ad1b23ccc12b880784db751c52408e1fb28c136d174a255d"
         },
-        "rules": 8941
+        "rules": 8980
       }
     }
   },
