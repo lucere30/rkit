@@ -6,30 +6,30 @@
         "engine": "152e4558a9bf3a6b80266367e4db6d8380185c2eb29feeee10431aebbd207256",
         "inputs": [
           {
-            "sha256": "3c09a45c2b576b96957d7b742de3d4936b25143082caad539c5b4ae2fdf542cd",
+            "sha256": "e8e2843570f9bc04233e5537ff2a0e1cb6f65896346df6dbb8b3fa73c884c893",
             "source": "https://raw.githubusercontent.com/deezertidal/private/refs/heads/main/rule/ADLite.list"
           }
         ],
         "omitted": {},
         "outputs": {
-          "lq/generated/adlite.list": "349184618edc0ef4d8cda74648f287ffbe0ab5e82481eaa9ec3eb46e1de4d0ce"
+          "lq/generated/adlite.list": "fa922530399216f3f65f64bf5a3c5f6fc6c3ca56a40d2853e4ba253deb6cd846"
         },
-        "rules": 61129
+        "rules": 61526
       },
       "mihomo": {
         "config_sha256": "a79a8ed7c506f260765fe93b7eedea1482f54a4a9e5e3ceeef104dbea59b4c52",
         "engine": "152e4558a9bf3a6b80266367e4db6d8380185c2eb29feeee10431aebbd207256",
         "inputs": [
           {
-            "sha256": "3c09a45c2b576b96957d7b742de3d4936b25143082caad539c5b4ae2fdf542cd",
+            "sha256": "e8e2843570f9bc04233e5537ff2a0e1cb6f65896346df6dbb8b3fa73c884c893",
             "source": "https://raw.githubusercontent.com/deezertidal/private/refs/heads/main/rule/ADLite.list"
           }
         ],
         "omitted": {},
         "outputs": {
-          "cat/adlite.yaml": "c78c088aa11f739d706cd12d3529d4bb74dd149a136f0642af9ffe9ba647f5aa"
+          "cat/adlite.yaml": "45bea897aad5206d983c0726fd015a280bcb159b5e4a6e51fc5e9304dad349d4"
         },
-        "rules": 61129
+        "rules": 61526
       },
       "singbox": {
         "config_sha256": "a79a8ed7c506f260765fe93b7eedea1482f54a4a9e5e3ceeef104dbea59b4c52",
@@ -427,7 +427,7 @@
             "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Proxy/Proxy.list"
           },
           {
-            "sha256": "888f63ea53b6fc36ee8157bfe6013179c0bab1dd05c8b86fa98d2c4d9326ff0d",
+            "sha256": "47169d3daf62da1f4523d0ae1ad24245849915a461d9780c090ac83eadc9223e",
             "source": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/gfw.txt"
           },
           {
